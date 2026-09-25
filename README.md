@@ -28,6 +28,8 @@ Codex , hermes , opencode blah blah 😹
 
 ---
 
-### 📫 Reach me
+### 📫 Reach me baby , call my phone say you need me baby
 
 Feel free to connect or check out my pinned repos!
+or email at : aleezazahra67@gmail.com
+
