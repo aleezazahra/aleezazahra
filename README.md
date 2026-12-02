@@ -32,4 +32,4 @@ Codex , hermes , opencode blah blah 😹
 
 Feel free to connect or check out my pinned repos!
 or email at : azahradum@gmail.com
-
+discord : aleezazahra (yes the perfect username again)
